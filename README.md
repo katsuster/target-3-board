@@ -9,6 +9,7 @@ Please refer to these repositories if you are interested in other modules of `ta
 
 * Remote: https://github.com/katsuster/target-3-remote
 * Server: https://github.com/katsuster/target-3-server
+* Case: https://github.com/katsuster/target-3-case
 
 
 ## Requires
